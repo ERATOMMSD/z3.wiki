@@ -13,3 +13,4 @@ A(x, y)⇒I(y)⇒B(y)が成立していることである。I=Bとすれば自�
 model-based projection
 # おしえてもらった資料
 # メモ
+https://drive.google.com/open?id=1efv8_4bUo5BRTKQRpv4vAU0BkV9bZmbl
